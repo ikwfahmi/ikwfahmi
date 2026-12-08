@@ -1,0 +1,30 @@
+[
+  {
+    "type": "season",
+    "fileName": "day.svg",
+    "growingAnimation": false,
+    "backgroundColor": "#f6f0df",
+    "foregroundColor": "#102033",
+    "strongColor": "#3157d5",
+    "weakColor": "#4c5e6b",
+    "radarColor": "#3157d5",
+    "contribColors1": ["#e5e8dc", "#c6ebd5", "#92d3b0", "#55b58a", "#21835f"],
+    "contribColors2": ["#e5e8dc", "#ccd6fa", "#97adee", "#6584e3", "#3157d5"],
+    "contribColors3": ["#e5e8dc", "#ffd5c7", "#ffb49d", "#f18668", "#c95037"],
+    "contribColors4": ["#e5e8dc", "#c9e9e8", "#9acccc", "#589eaa", "#236479"]
+  },
+  {
+    "type": "season",
+    "fileName": "night.svg",
+    "growingAnimation": false,
+    "backgroundColor": "#102033",
+    "foregroundColor": "#f6f0df",
+    "strongColor": "#ccf5df",
+    "weakColor": "#b7c8d8",
+    "radarColor": "#86a7ff",
+    "contribColors1": ["#21344a", "#305c4d", "#4d8c6b", "#83bfa0", "#ccf5df"],
+    "contribColors2": ["#21344a", "#284781", "#3e66be", "#6c93ed", "#a9c1ff"],
+    "contribColors3": ["#21344a", "#704239", "#a45643", "#da765d", "#ff987e"],
+    "contribColors4": ["#21344a", "#285463", "#3e8294", "#79b9c8", "#b7e5e8"]
+  }
+]
