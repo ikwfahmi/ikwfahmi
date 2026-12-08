@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280" role="img" aria-labelledby="flutter-title flutter-desc">
+  <title id="flutter-title">Titik Seduh, Flutter café app</title>
+  <desc id="flutter-desc">An ivory project card with a cobalt coffee cup and navy typography.</desc>
+  <defs>
+    <clipPath id="flutter-clip"><rect width="800" height="280" rx="24"/></clipPath>
+  </defs>
+  <style>
+    @keyframes cup-settle { 0%, 100% { transform: rotate(0deg); } 30% { transform: rotate(-5deg); } 65% { transform: rotate(2deg); } }
+    @keyframes steam-rise { 0% { opacity: 0.2; transform: translateY(7px); } 50% { opacity: 1; transform: translateY(-4px); } 100% { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: no-preference) {
+      .cup { transform-origin: 659px 214px; animation: cup-settle 3.2s ease-in-out both; }
+      .steam { animation: steam-rise 3.8s ease-in-out both; }
+    }
+  </style>
+  <g clip-path="url(#flutter-clip)">
+    <rect width="800" height="280" fill="#f6f0df"/>
+    <circle cx="797" cy="283" r="111" fill="#ff987e"/>
+    <g fill="#102033" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="44" y="53" font-size="24" font-weight="600">03 / FLUTTER</text>
+      <text x="41" y="134" font-size="64" font-weight="750" letter-spacing="-1.9">Titik Seduh</text>
+      <text x="44" y="184" font-size="34" font-weight="400">Flutter café app</text>
+    </g>
+    <g class="cup">
+    <path d="M714 109h13c38 0 38 55 0 55h-13" fill="none" stroke="#3157d5" stroke-width="12"/>
+    <path d="M600 102h118v63c0 32-26 54-59 54s-59-22-59-54z" fill="#3157d5"/>
+    </g>
+    <path d="M585 230h149" stroke="#102033" stroke-width="8" stroke-linecap="round"/>
+    <path class="steam" d="M635 78V54m39 24V42" stroke="#102033" stroke-width="7" stroke-linecap="round"/>
+    <path d="M44 231h74" stroke="#102033" stroke-width="6"/>
+  </g>
+</svg>
