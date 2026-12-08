@@ -5,10 +5,10 @@
     <clipPath id="kernel-clip"><rect width="800" height="280" rx="24"/></clipPath>
   </defs>
   <style>
-    @keyframes processor-start { 0%, 100% { transform: scale(1); } 30% { transform: scale(1.06); } 65% { transform: scale(0.98); } }
+    @keyframes processor-start { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.035); } }
     @keyframes signal { from { stroke-dashoffset: 74; } to { stroke-dashoffset: 0; } }
     @media (prefers-reduced-motion: no-preference) {
-      .processor { transform-origin: 664px 145px; animation: processor-start 3.4s ease-in-out both; }
+      .processor { transform-origin: 664px 145px; animation: processor-start 4.2s ease-in-out infinite; }
       .signal { stroke-dasharray: 74; animation: signal 1.2s ease-out both; }
     }
   </style>

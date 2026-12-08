@@ -38,6 +38,11 @@ SOFTWARE.</metadata><style>
       .tool-5 { animation-delay: 360ms; }
       .tool-6 { animation-delay: 450ms; }
       .tool-7 { animation-delay: 540ms; }
+      .tool-1 { animation: tool-breathe 4s ease-in-out infinite; }
+      @keyframes tool-breathe {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.035); }
+      }
       @keyframes tool-pop {
         0% { transform: translateY(10px) scale(.96); opacity: .85; }
         60% { transform: translateY(-4px) scale(1.015); opacity: 1; }

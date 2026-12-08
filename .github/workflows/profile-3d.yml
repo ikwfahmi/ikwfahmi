@@ -9,6 +9,7 @@ on:
     paths:
       - '.github/workflows/profile-3d.yml'
       - 'conf/github-profile-3d-contrib.json'
+      - 'scripts/add-profile-chart-motion.cjs'
 
 permissions:
   contents: write
@@ -31,6 +32,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: conf/github-profile-3d-contrib.json
+
+      - name: Add looping highlight to contribution charts
+        run: node scripts/add-profile-chart-motion.cjs profile-3d-contrib
 
       - name: Publish generated images
         uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4

@@ -6,10 +6,10 @@
   </defs>
   <style>
     @keyframes build-brackets { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
-    @keyframes build-slash { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes build-slash { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
     @media (prefers-reduced-motion: no-preference) {
       .brackets { stroke-dasharray: 1; animation: build-brackets 2.2s ease-out both; }
-      .slash { animation: build-slash 0.8s 1.1s ease-out both; }
+      .slash { animation: build-slash 3.4s ease-in-out infinite; }
     }
   </style>
   <g clip-path="url(#tooling-clip)">

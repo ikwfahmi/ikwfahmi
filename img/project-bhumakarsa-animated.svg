@@ -7,8 +7,10 @@
   <style>
     @keyframes window-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
     @keyframes content-arrive { from { opacity: 0; transform: translateY(9px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes site-activity { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
     @media (prefers-reduced-motion: no-preference) {
       .window { stroke-dasharray: 1; animation: window-draw 1.7s ease-out both; }
+      .activity-line { animation: site-activity 3.2s 1.7s ease-in-out infinite; }
       .content { animation: content-arrive 1.2s 0.8s ease-out both; }
     }
   </style>
@@ -27,7 +29,7 @@
     <path d="M606 93h34" stroke="#ccf5df" stroke-width="6" stroke-linecap="round"/>
     <g class="content">
       <rect x="604" y="130" width="44" height="56" rx="3" fill="#ccf5df"/>
-      <path d="M666 137h58m-58 21h58m-58 21h38" stroke="#f6f0df" stroke-width="6"/>
+      <path class="activity-line" d="M666 137h58m-58 21h58m-58 21h38" stroke="#f6f0df" stroke-width="6"/>
     </g>
     <path d="M44 231h74" stroke="#f6f0df" stroke-width="6"/>
   </g>

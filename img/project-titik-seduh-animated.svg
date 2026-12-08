@@ -8,8 +8,8 @@
     @keyframes cup-settle { 0%, 100% { transform: rotate(0deg); } 30% { transform: rotate(-5deg); } 65% { transform: rotate(2deg); } }
     @keyframes steam-rise { 0% { opacity: 0.2; transform: translateY(7px); } 50% { opacity: 1; transform: translateY(-4px); } 100% { opacity: 1; transform: translateY(0); } }
     @media (prefers-reduced-motion: no-preference) {
-      .cup { transform-origin: 659px 214px; animation: cup-settle 3.2s ease-in-out both; }
-      .steam { animation: steam-rise 3.8s ease-in-out both; }
+      .cup { transform-origin: 659px 214px; animation: cup-settle 4.8s ease-in-out infinite; }
+      .steam { animation: steam-rise 4.2s ease-in-out infinite; }
     }
   </style>
   <g clip-path="url(#flutter-clip)">

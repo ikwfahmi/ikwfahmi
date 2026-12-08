@@ -23,11 +23,10 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.</metadata><style>
     .badge-trace { opacity: 0; }
     @media (prefers-reduced-motion: no-preference) {
-      .badge-trace { transform-origin: left; animation: badge-reveal 1200ms ease-out; }
+      .badge-trace { transform-origin: left; animation: badge-reveal 3s ease-in-out infinite; }
       @keyframes badge-reveal {
-        0% { transform: scaleX(0); opacity: .9; }
-        75% { transform: scaleX(1); opacity: .9; }
-        100% { transform: scaleX(1); opacity: 0; }
+        0%, 100% { transform: scaleX(0); opacity: .2; }
+        50% { transform: scaleX(1); opacity: .9; }
       }
     }
   </style><g shape-rendering="crispEdges"><rect width="83" height="28" fill="#102033" /><rect x="83" width="101.25" height="28" fill="#ff987e" /></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100"><text transform="scale(.1)" x="415" y="175" textLength="590">BASED IN</text><text transform="scale(.1)" x="1336.25" y="175" textLength="772.5" font-weight="bold" fill="#333">INDONESIA</text></g><rect class="badge-trace" x="0" y="26" width="184.25" height="2" fill="#f6f0df" aria-hidden="true" /></svg>

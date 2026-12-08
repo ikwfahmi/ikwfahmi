@@ -6,14 +6,14 @@
     <clipPath id="canvas"><rect width="1600" height="440" rx="32"/></clipPath>
   </defs>
   <style>
-    @keyframes color-drift { 0% { transform: translate(-24px, 8px); } 55% { transform: translate(28px, -10px); } 100% { transform: translate(0, 0); } }
+    @keyframes color-drift { 0%, 100% { transform: translate(-24px, 8px); } 50% { transform: translate(24px, -8px); } }
     @keyframes name-arrive { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
     @keyframes accent-pulse { 0%, 100% { opacity: 1; } 40% { opacity: 0.35; } 70% { opacity: 1; } }
     @media (prefers-reduced-motion: no-preference) {
-      .color-clouds { animation: color-drift 4s ease-in-out both; }
+      .color-clouds { animation: color-drift 18s ease-in-out infinite; }
       .name { animation: name-arrive 0.9s ease-out both; }
       .intro { animation: name-arrive 0.8s 0.2s ease-out both; }
-      .accent { animation: accent-pulse 2.6s 0.8s ease-in-out both; }
+      .accent { animation: accent-pulse 3.6s 0.8s ease-in-out infinite; }
     }
   </style>
   <g clip-path="url(#canvas)">
