@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="img/github-header-modern.svg" alt="M. Ikhwan Fahmi. Linux kernels, build tooling, and Flutter apps." width="100%" />
+  <img src="img/profile-banner.svg" alt="M. Ikhwan Fahmi. Linux kernels, build tooling, and Flutter apps." width="100%" />
 
   <h1>From kernel to app.</h1>
 
@@ -41,13 +41,13 @@
 ## A few things I build &amp; contribute to
 
 <p align="center">
-  <a href="https://github.com/Kyura-Ground/android_kernel_asus_sdm660-4.19"><img src="img/project-kernel.svg" alt="ASUS SDM660: Linux 4.19 kernel. Open the repository." width="400" /></a>
-  <a href="https://github.com/Kyura-Ground/cooking-kernel"><img src="img/project-tooling.svg" alt="cooking-kernel: Linux kernel build tooling. Open the repository." width="400" /></a>
-  <a href="https://github.com/ikwfahmi/titik-seduh"><img src="img/project-flutter.svg" alt="Titik Seduh: A café application built with Flutter. Open the repository." width="400" /></a>
+  <a href="https://github.com/Kyura-Ground/android_kernel_asus_sdm660-4.19"><img src="img/project-linux-kernel.svg" alt="ASUS SDM660: Linux 4.19 kernel. Open the repository." width="400" /></a>
+  <a href="https://github.com/Kyura-Ground/cooking-kernel"><img src="img/project-kernel-tooling.svg" alt="cooking-kernel: Linux kernel build tooling. Open the repository." width="400" /></a>
+  <a href="https://github.com/ikwfahmi/titik-seduh"><img src="img/project-titik-seduh.svg" alt="Titik Seduh: A café application built with Flutter. Open the repository." width="400" /></a>
+  <a href="https://github.com/ikwfahmi/bhumakarsa-kkm"><img src="img/project-bhumakarsa.svg" alt="BHUMAKARSA: A community website built with Next.js and Supabase. Open the repository." width="400" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ikwfahmi/bhumakarsa-kkm">BHUMAKARSA: a community website with Next.js and Supabase</a><br />
   <a href="https://github.com/ikwfahmi/smart_charity_box">Smart Charity Box: my ESP8266/ESP32 IoT project</a>
 </p>
 
