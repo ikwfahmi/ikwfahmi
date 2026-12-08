@@ -1,16 +1,16 @@
 <div align="center">
-  <img src="img/github-header-modern.svg" alt="M. Ikhwan Fahmi. Android devices, Linux kernels, and Flutter apps." width="100%" />
+  <img src="img/github-header-modern.svg" alt="M. Ikhwan Fahmi. Linux kernels, build tooling, and Flutter apps." width="100%" />
 
   <h1>From kernel to app.</h1>
 
   <p>
     I'm <strong>Ikhwan</strong>, an Informatics Engineering student from <strong>Indonesia</strong>.<br />
-    I work on Android devices, Linux kernels, build tooling, and Flutter applications.
+    I work on Linux kernels, build tooling, and Flutter applications.
   </p>
 
   <p>
     <a href="https://github.com/ikwfahmi?tab=repositories"><img src="https://img.shields.io/badge/My_repositories-3157D5?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Browse my public repositories" height="28" /></a>
-    <a href="https://github.com/Kyura-Ground"><img src="https://img.shields.io/badge/Kyura_Ground-CCF5DF?style=for-the-badge&amp;logo=android&amp;logoColor=102033" alt="Visit Kyura Ground on GitHub" height="28" /></a>
+    <a href="https://github.com/Kyura-Ground"><img src="https://img.shields.io/badge/Kyura_Ground-CCF5DF?style=for-the-badge&amp;logo=linux&amp;logoColor=102033" alt="Visit Kyura Ground on GitHub" height="28" /></a>
     <img src="https://img.shields.io/badge/Based_in-Indonesia-FF987E?style=for-the-badge&amp;labelColor=102033" alt="Based in Indonesia" height="28" />
   </p>
 </div>
@@ -41,13 +41,13 @@
 ## A few things I build &amp; contribute to
 
 <p align="center">
-  <a href="https://github.com/Kyura-Ground/android_kernel_asus_sdm660-4.19"><img src="img/project-kernel.svg" alt="ASUS SDM660: Linux 4.19 kernel for Zenfone Max Pro M1/M2. Open the repository." width="400" /></a>
-  <a href="https://github.com/Kyura-Ground/android_device_asus_X00TD-4.19"><img src="img/project-device.svg" alt="X00TD: Android device tree for Zenfone Max Pro M1. Open the repository." width="400" /></a>
-  <a href="https://github.com/Kyura-Ground/cooking-kernel"><img src="img/project-tooling.svg" alt="cooking-kernel: Shell tooling for Android kernel builds. Open the repository." width="400" /></a>
+  <a href="https://github.com/Kyura-Ground/android_kernel_asus_sdm660-4.19"><img src="img/project-kernel.svg" alt="ASUS SDM660: Linux 4.19 kernel. Open the repository." width="400" /></a>
+  <a href="https://github.com/Kyura-Ground/cooking-kernel"><img src="img/project-tooling.svg" alt="cooking-kernel: Linux kernel build tooling. Open the repository." width="400" /></a>
   <a href="https://github.com/ikwfahmi/titik-seduh"><img src="img/project-flutter.svg" alt="Titik Seduh: A café application built with Flutter. Open the repository." width="400" /></a>
 </p>
 
 <p align="center">
+  <a href="https://github.com/ikwfahmi/bhumakarsa-kkm">BHUMAKARSA: a community website with Next.js and Supabase</a><br />
   <a href="https://github.com/ikwfahmi/smart_charity_box">Smart Charity Box: my ESP8266/ESP32 IoT project</a>
 </p>
 

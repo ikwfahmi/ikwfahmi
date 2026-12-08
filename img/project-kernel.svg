@@ -8,7 +8,7 @@
     <rect width="800" height="280" fill="#ccf5df"/>
     <circle cx="785" cy="285" r="113" fill="#ff987e"/>
     <g fill="#102033" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-      <text x="44" y="53" font-size="24" font-weight="600">01 / ANDROID</text>
+      <text x="44" y="53" font-size="24" font-weight="600">01 / KERNEL</text>
       <text x="42" y="133" font-size="58" font-weight="750" letter-spacing="-1.8">ASUS SDM660</text>
       <text x="44" y="183" font-size="34" font-weight="400">Linux 4.19 kernel</text>
     </g>
