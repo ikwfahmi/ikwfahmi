@@ -1,75 +1,64 @@
 <div align="center">
-  <img src="img/github-header-banner.png" alt="Hello World! I'm M. Ikhwan Fahmi, an Informatics Engineering student." width="100%" />
+  <img src="img/github-header-modern.svg" alt="M. Ikhwan Fahmi. Android devices, Linux kernels, and Flutter apps." width="100%" />
 
-  <h1>M. Ikhwan Fahmi</h1>
-
-  <p><strong>Android devices · Linux kernels · Flutter apps</strong></p>
+  <h1>From kernel to app.</h1>
 
   <p>
-    Informatics Engineering student from Indonesia.<br />
-    I work on Android device trees, kernels, build tooling, and applications.
+    I'm <strong>Ikhwan</strong>, an Informatics Engineering student from <strong>Indonesia</strong>.<br />
+    I work on Android devices, Linux kernels, build tooling, and Flutter applications.
   </p>
 
   <p>
-    <a href="https://github.com/ikwfahmi?tab=repositories">
-      <img src="https://img.shields.io/badge/Public_repositories-263321?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Browse my public repositories" height="28" />
-    </a>
-    <a href="https://github.com/Kyura-Ground">
-      <img src="https://img.shields.io/badge/Kyura_Ground-466236?style=for-the-badge&amp;logo=android&amp;logoColor=white" alt="Visit Kyura Ground on GitHub" height="28" />
-    </a>
+    <a href="https://github.com/ikwfahmi?tab=repositories"><img src="https://img.shields.io/badge/My_repositories-3157D5?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Browse my public repositories" height="28" /></a>
+    <a href="https://github.com/Kyura-Ground"><img src="https://img.shields.io/badge/Kyura_Ground-CCF5DF?style=for-the-badge&amp;logo=android&amp;logoColor=102033" alt="Visit Kyura Ground on GitHub" height="28" /></a>
+    <img src="https://img.shields.io/badge/Based_in-Indonesia-FF987E?style=for-the-badge&amp;labelColor=102033" alt="Based in Indonesia" height="28" />
   </p>
 </div>
 
-## Behind the builds
+## A year of contributions
 
-- **Android & kernels:** device configuration and Linux 4.19 kernel work for the ASUS Zenfone Max Pro M1/M2.
-- **Build tooling:** shell scripts for Android kernel and custom ROM builds.
-- **Applications:** Flutter projects, including a café app, alongside IoT experiments.
+<p align="center">
+  <a href="https://raw.githubusercontent.com/ikwfahmi/ikwfahmi/output-3d/day.svg">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ikwfahmi/ikwfahmi/output-3d/night.svg" />
+      <img src="https://raw.githubusercontent.com/ikwfahmi/ikwfahmi/output-3d/day.svg" alt="A 3D calendar of my GitHub contributions, with contribution types and programming languages. Open the full-size chart." width="100%" />
+    </picture>
+  </a>
+</p>
 
-## Tools I work with
+<p align="center"><a href="https://github.com/ikwfahmi?tab=overview">View my contributions on GitHub</a></p>
+
+## My toolbox
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux%2Cc%2Cbash%2Cgit%2Cgithub%2Cflutter%2Cdart&amp;theme=dark" />
-    <img src="https://skillicons.dev/icons?i=linux%2Cc%2Cbash%2Cgit%2Cgithub%2Cflutter%2Cdart&amp;theme=light" alt="Linux, C, Bash, Git, GitHub, Flutter, and Dart" width="386" />
+    <img src="https://skillicons.dev/icons?i=linux%2Cc%2Cbash%2Cgit%2Cgithub%2Cflutter%2Cdart&amp;theme=light" alt="Linux, C, Bash, Git, GitHub, Flutter, and Dart" width="490" />
   </picture>
-  <p><sub>Linux · C · Bash · Git · GitHub · Flutter · Dart</sub></p>
+  <p><sub>Linux &amp; C for the internals · Bash &amp; Git for the workflow · Flutter &amp; Dart for the apps</sub></p>
 </div>
 
-## Selected work
+## A few things I build &amp; contribute to
 
-Projects I build and contribute to, across Android, tooling, and apps.
+<p align="center">
+  <a href="https://github.com/Kyura-Ground/android_kernel_asus_sdm660-4.19"><img src="img/project-kernel.svg" alt="ASUS SDM660: Linux 4.19 kernel for Zenfone Max Pro M1/M2. Open the repository." width="400" /></a>
+  <a href="https://github.com/Kyura-Ground/android_device_asus_X00TD-4.19"><img src="img/project-device.svg" alt="X00TD: Android device tree for Zenfone Max Pro M1. Open the repository." width="400" /></a>
+  <a href="https://github.com/Kyura-Ground/cooking-kernel"><img src="img/project-tooling.svg" alt="cooking-kernel: Shell tooling for Android kernel builds. Open the repository." width="400" /></a>
+  <a href="https://github.com/ikwfahmi/titik-seduh"><img src="img/project-flutter.svg" alt="Titik Seduh: A café application built with Flutter. Open the repository." width="400" /></a>
+</p>
 
-| Project | What I work on |
-| :--- | :--- |
-| [ASUS SDM660 kernel](https://github.com/Kyura-Ground/android_kernel_asus_sdm660-4.19) | Linux 4.19 kernel work for the Zenfone Max Pro M1/M2. |
-| [X00TD device tree](https://github.com/Kyura-Ground/android_device_asus_X00TD-4.19) | Android device configuration for the Zenfone Max Pro M1 with Linux 4.19. |
-| [cooking-kernel](https://github.com/Kyura-Ground/cooking-kernel) | Shell tooling for building Android kernels. |
-| [Titik Seduh](https://github.com/ikwfahmi/titik-seduh) | A café application built with Flutter. |
-| [Smart Charity Box](https://github.com/ikwfahmi/smart_charity_box) | An IoT charity box project using ESP8266/ESP32 and sensors. |
-
-## GitHub activity
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ikwfahmi&amp;theme=github_dark" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ikwfahmi&amp;theme=github" alt="GitHub contribution statistics for ikwfahmi" width="340" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ikwfahmi&amp;theme=github_dark&amp;utcOffset=7" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ikwfahmi&amp;theme=github&amp;utcOffset=7" alt="GitHub commits by hour in UTC+7" width="340" />
-  </picture>
-  <p><a href="https://github.com/ikwfahmi?tab=overview">View contributions on GitHub</a></p>
-</div>
+<p align="center">
+  <a href="https://github.com/ikwfahmi/smart_charity_box">Smart Charity Box: my ESP8266/ESP32 IoT project</a>
+</p>
 
 <details>
-  <summary><strong>Contribution snake</strong> · expand to show, collapse to hide</summary>
+  <summary><strong>A little contribution snake</strong> · open to play, close to hide</summary>
 
   <p>A playful view of my GitHub contribution history.</p>
 
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ikwfahmi&amp;theme=github_dark" />
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ikwfahmi&amp;theme=github" />
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ikwfahmi/ikwfahmi/output-3d/night.svg" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ikwfahmi/ikwfahmi/output-3d/day.svg" />
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ikwfahmi/ikwfahmi/output/github-snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/ikwfahmi/ikwfahmi/output/github-snake.svg" alt="GitHub contribution snake, with static statistics for reduced motion" width="100%" />
   </picture>

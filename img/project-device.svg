@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280" role="img" aria-labelledby="device-title device-desc">
+  <title id="device-title">X00TD, Android device tree</title>
+  <desc id="device-desc">A cobalt project card with a mint phone illustration and white typography.</desc>
+  <defs>
+    <clipPath id="device-clip"><rect width="800" height="280" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#device-clip)">
+    <rect width="800" height="280" fill="#3157d5"/>
+    <circle cx="803" cy="284" r="118" fill="#ccf5df"/>
+    <g fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="44" y="53" font-size="24" font-weight="600">02 / DEVICE</text>
+      <text x="41" y="136" font-size="68" font-weight="750" letter-spacing="-2">X00TD</text>
+      <text x="44" y="186" font-size="34" font-weight="400">Android device tree</text>
+    </g>
+    <g transform="rotate(12 671 145)">
+      <rect x="612" y="48" width="118" height="190" rx="24" fill="#ccf5df" stroke="#ffffff" stroke-width="8"/>
+      <path d="M650 63h42" stroke="#3157d5" stroke-width="7" stroke-linecap="round"/>
+      <rect x="630" y="91" width="81" height="63" rx="5" fill="#3157d5"/>
+      <path d="M633 176h74m-74 18h49" stroke="#102033" stroke-width="7"/>
+      <circle cx="671" cy="220" r="5" fill="#3157d5"/>
+    </g>
+    <path d="M44 231h74" stroke="#ffffff" stroke-width="6"/>
+  </g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280" role="img" aria-labelledby="kernel-title kernel-desc">
+  <title id="kernel-title">ASUS SDM660, Linux 4.19 kernel</title>
+  <desc id="kernel-desc">A mint project card with a navy processor illustration and a coral corner.</desc>
+  <defs>
+    <clipPath id="kernel-clip"><rect width="800" height="280" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#kernel-clip)">
+    <rect width="800" height="280" fill="#ccf5df"/>
+    <circle cx="785" cy="285" r="113" fill="#ff987e"/>
+    <g fill="#102033" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="44" y="53" font-size="24" font-weight="600">01 / ANDROID</text>
+      <text x="42" y="133" font-size="58" font-weight="750" letter-spacing="-1.8">ASUS SDM660</text>
+      <text x="44" y="183" font-size="34" font-weight="400">Linux 4.19 kernel</text>
+    </g>
+    <g fill="none" stroke="#102033" stroke-width="8" stroke-linecap="square">
+      <rect x="604" y="85" width="120" height="120" rx="10"/>
+      <path d="M630 64v21m34-21v21m34-21v21M630 205v21m34-21v21m34-21v21M583 111h21m-21 34h21m-21 34h21m120-68h21m-21 34h21m-21 34h21"/>
+    </g>
+    <rect x="638" y="119" width="52" height="52" rx="4" fill="#102033"/>
+    <path d="M646 127h20v20h-20z" fill="#ccf5df"/>
+    <path d="M44 231h74" stroke="#102033" stroke-width="6"/>
+  </g>
+</svg>

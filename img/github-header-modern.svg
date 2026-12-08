@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">M. Ikhwan Fahmi</title>
+  <desc id="description">Ikhwan Fahmi in bold navy type on an ivory canvas with soft mint, cobalt, and coral color clouds. Android devices, Linux kernels, and Flutter apps.</desc>
+  <defs>
+    <filter id="blur" x="-70%" y="-100%" width="240%" height="300%"><feGaussianBlur stdDeviation="58"/></filter>
+    <clipPath id="canvas"><rect width="1600" height="440" rx="32"/></clipPath>
+  </defs>
+  <g clip-path="url(#canvas)">
+    <rect width="1600" height="440" fill="#F6F0DF"/>
+    <g filter="url(#blur)" opacity="0.78">
+      <ellipse cx="334" cy="240" rx="269" ry="135" fill="#CCF5DF"/>
+      <ellipse cx="820" cy="170" rx="250" ry="99" fill="#A4B8FF"/>
+      <ellipse cx="1256" cy="270" rx="230" ry="124" fill="#FF987E"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#102033">
+      <text x="800" y="105" font-size="29" font-weight="700">@ikwfahmi</text>
+      <text x="800" y="264" font-size="139" font-weight="900" letter-spacing="-6">Ikhwan Fahmi<tspan fill="#3157D5">.</tspan></text>
+      <text x="800" y="343" font-size="31" font-weight="700">Android devices · Linux kernels · Flutter apps</text>
+    </g>
+  </g>
+</svg>

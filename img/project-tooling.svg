@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="280" viewBox="0 0 800 280" role="img" aria-labelledby="tooling-title tooling-desc">
+  <title id="tooling-title">cooking-kernel, Android build tooling</title>
+  <desc id="tooling-desc">A coral project card with bold navy code brackets and an ivory corner.</desc>
+  <defs>
+    <clipPath id="tooling-clip"><rect width="800" height="280" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#tooling-clip)">
+    <rect width="800" height="280" fill="#ff987e"/>
+    <path d="M690 280 800 170v110z" fill="#f6f0df"/>
+    <g fill="#102033" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="44" y="53" font-size="24" font-weight="600">03 / TOOLING</text>
+      <text x="42" y="132" font-size="55" font-weight="750" letter-spacing="-1.7">cooking-kernel</text>
+      <text x="44" y="183" font-size="34" font-weight="400">Android build tooling</text>
+    </g>
+    <g fill="none" stroke="#102033" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter">
+      <path d="M624 78h-35v132h35m86-132h35v132h-35"/>
+      <path d="m685 95-36 98"/>
+    </g>
+    <path d="M44 231h74" stroke="#102033" stroke-width="6"/>
+  </g>
+</svg>
